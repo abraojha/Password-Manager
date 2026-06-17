@@ -1,0 +1,11 @@
+Password Manager:
+
+Uses:
+1. Dictionery
+2. loops
+3. Conditional
+4. Module - random
+5. File handling
+
+What it will do? :
+1. Website & Password
